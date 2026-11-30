@@ -41,7 +41,6 @@ class TRelevePlot(MonitoringHabitatStation):
     cor_releve_strats = DB.relationship("CorRelevePlotStrat", backref="id_releve_plot_s")
     cor_releve_taxons = DB.relationship("CorRelevePlotTaxon", backref="id_releve_plot_t")
 
-    t_base_visit = DB.relationship(TBaseVisits)
     t_plot = DB.relationship(TPlot)
 
 
@@ -65,7 +64,6 @@ class CorRelevePlotStrat(MonitoringHabitatStation):
     cover_pourcentage = DB.Column(DB.Integer)
 
     t_nomenclature = DB.relationship(TNomenclatures)
-    t_releve_plot = DB.relationship(TRelevePlot)
 
 
 @serializable
@@ -95,7 +93,6 @@ class CorRelevePlotTaxon(MonitoringHabitatStation):
     cover_pourcentage = DB.Column(DB.Float)
 
     cor_hab_taxon = DB.relationship(CorHabTaxon)
-    t_releve_plot = DB.relationship(TRelevePlot)
     sciname = DB.relationship(Taxref)
 
 @serializable
@@ -119,7 +116,6 @@ class CorTransectVisitPerturbation(MonitoringHabitatStation):
         nullable=False,
     )
 
-    t_base_visit = DB.relationship(TBaseVisits)
     t_nomenclature = DB.relationship(TNomenclatures)
 
 @serializable

@@ -19,7 +19,7 @@ export class PlotReleveComponent implements OnInit, OnChanges {
   @Output() plotReleve = new EventEmitter();
   private isModified: boolean = false;
   private relevePlotId;
-  taxonApiEndPoint = `${this.config.API_TAXHUB}/taxref/search/lb_nom`;
+  taxonApiEndPoint = `${this.config.API_ENDPOINT}/taxhub/taxref/search/lb_nom`;
   plotForm: FormGroup;
   scinameCodeControl: FormControl = new FormControl(null);
   hasStrateCovering: Boolean;
