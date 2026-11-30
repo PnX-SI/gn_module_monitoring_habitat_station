@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+#### 🚀 Added
+
+### 🐛 Fixed
+
+- Typo in backend/gn_module_monitoring_habitat_station/migrations/data/schema.sql
+- Fix python version warnings
+- Fix SQLAlchemy overlaps warnings
+
+### 🔄 Changed
+
+- Update LICENCE declaration in pyproject.toml
+- Adding the new multiSelect parameters to pnx-observers and setting it to true to keep the multi observers input behaviour
+- Update from id_nomenclature_type_site to cor_site_type.id_base_site in sites API calls
+- Update camel cased model names to underscored names
+- Update Taxhub api calls to use internal taxhub
+- Remove unused code
+- Improve types in TS components
+
 ## [2.0.0] - 2026-06-10
 
 ### 🚀 Added
