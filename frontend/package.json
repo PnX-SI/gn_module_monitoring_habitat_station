@@ -1,6 +1,6 @@
 {
   "name": "monitoring_habitat_station",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Module Suivi Habitat Station",
   "license": "GPLv3",
   "dependencies": {
