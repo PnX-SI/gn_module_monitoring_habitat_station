@@ -11,6 +11,14 @@ et ce projet adhère à [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ### 🐛 Corrections
 
+### 🔄 Changements
+
+## [2.1.0] - 2026-12-03
+
+#### 🚀 Ajouts
+
+### 🐛 Corrections
+
 - Typo dans backend/gn_module_monitoring_habitat_station/migrations/data/schema.sql
 - Corrige les warnings sur les versions python
 - Corrige les warnings sur les overlaps SQLAlchemy

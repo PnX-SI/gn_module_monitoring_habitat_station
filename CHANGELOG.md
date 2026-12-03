@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### 🐛 Fixed
 
+### 🔄 Changed
+
+## [2.1.0] - 2026-12-03
+
+#### 🚀 Added
+
+### 🐛 Fixed
+
 - Typo in backend/gn_module_monitoring_habitat_station/migrations/data/schema.sql
 - Fix python version warnings
 - Fix SQLAlchemy overlaps warnings
